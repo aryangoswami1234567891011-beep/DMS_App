@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\application\\DMS_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|d:\\application\\dms_app\\dms_app\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|d:\\application\\dms_app\\dms_app\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\dms_records.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\dms_records.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\dmshome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\dmshome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\dms_records.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\dms_records.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\dms_records.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\dms_records.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\upload_file.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\upload_file.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\dmshome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\dmshome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\upload_file.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\upload_file.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|D:\\application\\DMS_App\\dms_app\\site1.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A063ADE-1AF6-4630-93F1-1CA6B8D69A40}|DMS_App\\DMS_App.csproj|solutionrelative:dms_app\\site1.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DMSHome.aspx.cs",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\DMSHome.aspx.cs",
+              "RelativeDocumentMoniker": "DMS_App\\DMSHome.aspx.cs",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\DMSHome.aspx.cs",
+              "RelativeToolTip": "DMS_App\\DMSHome.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T11:45:07.062Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "upload_file.aspx",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\upload_file.aspx",
+              "RelativeDocumentMoniker": "DMS_App\\upload_file.aspx",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\upload_file.aspx",
+              "RelativeToolTip": "DMS_App\\upload_file.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-23T04:12:45.677Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DMS_RECORDS.aspx",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\DMS_RECORDS.aspx",
+              "RelativeDocumentMoniker": "DMS_App\\DMS_RECORDS.aspx",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\DMS_RECORDS.aspx",
+              "RelativeToolTip": "DMS_App\\DMS_RECORDS.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-28T04:50:27.756Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\Login.aspx",
+              "RelativeDocumentMoniker": "DMS_App\\Login.aspx",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\Login.aspx",
+              "RelativeToolTip": "DMS_App\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-29T10:52:19.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DMS_RECORDS.aspx.cs",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\DMS_RECORDS.aspx.cs",
+              "RelativeDocumentMoniker": "DMS_App\\DMS_RECORDS.aspx.cs",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\DMS_RECORDS.aspx.cs",
+              "RelativeToolTip": "DMS_App\\DMS_RECORDS.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T05:07:08.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\Web.config",
+              "RelativeDocumentMoniker": "DMS_App\\Web.config",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\Web.config",
+              "RelativeToolTip": "DMS_App\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-23T04:34:08.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DMSHome.aspx",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\DMSHome.aspx",
+              "RelativeDocumentMoniker": "DMS_App\\DMSHome.aspx",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\DMSHome.aspx",
+              "RelativeToolTip": "DMS_App\\DMSHome.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-21T06:37:07.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "DMS_App\\Login.aspx.cs",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\Login.aspx.cs",
+              "RelativeToolTip": "DMS_App\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:20:40.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DMS_RECORDS.aspx.designer.cs",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\DMS_RECORDS.aspx.designer.cs",
+              "RelativeDocumentMoniker": "DMS_App\\DMS_RECORDS.aspx.designer.cs",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\DMS_RECORDS.aspx.designer.cs",
+              "RelativeToolTip": "DMS_App\\DMS_RECORDS.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:03:37.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Site1.Master",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\Site1.Master",
+              "RelativeDocumentMoniker": "DMS_App\\Site1.Master",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\Site1.Master",
+              "RelativeToolTip": "DMS_App\\Site1.Master",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-20T11:30:34.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "upload_file.aspx.cs",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\upload_file.aspx.cs",
+              "RelativeDocumentMoniker": "DMS_App\\upload_file.aspx.cs",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\upload_file.aspx.cs",
+              "RelativeToolTip": "DMS_App\\upload_file.aspx.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAYwDgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T04:31:54.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Site1.Master.designer.cs",
+              "DocumentMoniker": "D:\\application\\DMS_App\\DMS_App\\Site1.Master.designer.cs",
+              "RelativeDocumentMoniker": "DMS_App\\Site1.Master.designer.cs",
+              "ToolTip": "D:\\application\\DMS_App\\DMS_App\\Site1.Master.designer.cs",
+              "RelativeToolTip": "DMS_App\\Site1.Master.designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T11:32:33.899Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
